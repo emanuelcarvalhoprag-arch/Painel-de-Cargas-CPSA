@@ -1,0 +1,9 @@
+{
+  "viaturas": {
+    "carro-grua": {
+      "nome": "Carro Grua",
+      "quantidade": 1,
+      "horasDia": 8
+    }
+  }
+}

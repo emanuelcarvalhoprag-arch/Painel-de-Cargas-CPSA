@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.env
+venv/
+.venv/
+
+# Backups (muitos ficheiros; opcional: remova esta linha se quiser versionar backups)
+backups/
+
+# Excel enviado pelo utilizador (dados sensíveis)
+excel_uploaded.xlsx
+excel_last_modified.json
+
+# Base de dados SQLite (gerada em runtime; opcional: remover para versionar cópia)
+painel_cargas.db
+
+# Opcional: descomente as linhas abaixo para NÃO subir os JSON com dados para o GitHub
+# dados_cargas.json
+# tratadas.json
+# alteracoes_site.json
+# historico_alteracoes.json
+# matriculas.json
+# config_viaturas.json
+# tipos_viaturas.json
+# tipos_transporte.json
+# cancelamentos.json

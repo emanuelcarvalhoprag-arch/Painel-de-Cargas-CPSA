@@ -1,0 +1,12 @@
+# Render.com - deploy do Painel de Cargas
+# Em dashboard.render.com: New > Blueprint e selecione este repositório; o Render usa este ficheiro.
+
+services:
+  - type: web
+    name: painel-cargas
+    runtime: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: python server.py
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.11.0

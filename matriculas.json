@@ -1,0 +1,172 @@
+{
+  "matriculas": [
+    {
+      "matricula": "BG-52-ZE",
+      "motorista": "Vitor Januario",
+      "tipo_viatura": "porta-maquinas",
+      "sede": "Tojal"
+    },
+    {
+      "matricula": "94-TA-46",
+      "motorista": "Amilcar Carreira",
+      "tipo_viatura": "porta-maquinas",
+      "sede": "Tojal"
+    },
+    {
+      "matricula": "BE-10-MB",
+      "motorista": "Davide Nunes",
+      "tipo_viatura": "porta-maquinas",
+      "sede": "Tojal"
+    },
+    {
+      "matricula": "BE-11-MB",
+      "motorista": "Agostinho Louro",
+      "tipo_viatura": "semi-reboque",
+      "sede": "Tojal"
+    },
+    {
+      "matricula": "BE-09-MB",
+      "motorista": "Celso Cristo",
+      "tipo_viatura": "semi-reboque",
+      "sede": "Tojal"
+    },
+    {
+      "matricula": "25-ZO-41",
+      "motorista": "JOAQUIM PACHECO",
+      "tipo_viatura": "semi-reboque",
+      "sede": "Tojal"
+    },
+    {
+      "matricula": "44-QI-51",
+      "motorista": "JOSE CARVALHO",
+      "tipo_viatura": "semi-reboque",
+      "sede": "Tojal"
+    },
+    {
+      "matricula": "25-ZO-49",
+      "motorista": "JOAO MAXIMIANO",
+      "tipo_viatura": "semi-reboque",
+      "sede": "Tojal"
+    },
+    {
+      "matricula": "74-TC-56",
+      "motorista": "FRANCISCO LEITAO",
+      "tipo_viatura": "semi-reboque",
+      "sede": "Tojal"
+    },
+    {
+      "matricula": "AN-90-AV",
+      "motorista": "RAUL CARREIRA",
+      "tipo_viatura": "quatro-eixos",
+      "sede": "Tojal"
+    },
+    {
+      "matricula": "BG-56-ZE",
+      "motorista": "RAQUEL OLIVEIRA",
+      "tipo_viatura": "quatro-eixos",
+      "sede": "Tojal"
+    },
+    {
+      "matricula": "25-ZO-42",
+      "motorista": "BENARDO FALÉ",
+      "tipo_viatura": "quatro-eixos",
+      "sede": "Tojal"
+    },
+    {
+      "matricula": "BG-53-ZE",
+      "motorista": "BEATRIZ MOREIRA",
+      "tipo_viatura": "quatro-eixos",
+      "sede": "Tojal"
+    },
+    {
+      "matricula": "BG-55-ZE",
+      "motorista": "AMERICO MATOS",
+      "tipo_viatura": "quatro-eixos",
+      "sede": "Tojal"
+    },
+    {
+      "matricula": "BG-51-ZE",
+      "motorista": "PEDRO HENRIQUES",
+      "tipo_viatura": "quatro-eixos",
+      "sede": "Tojal"
+    },
+    {
+      "matricula": "AN-87-AV",
+      "motorista": "ANTONIO LUIS",
+      "tipo_viatura": "quatro-eixos",
+      "sede": "Tojal"
+    },
+    {
+      "matricula": "42-FF-75",
+      "motorista": "JOSÉ FERREIRA",
+      "tipo_viatura": "quatro-eixos",
+      "sede": "Tojal"
+    },
+    {
+      "matricula": "25-ZO-51",
+      "motorista": "ANDRESA OLIVEIRA",
+      "tipo_viatura": "quatro-eixos",
+      "sede": "Tojal"
+    },
+    {
+      "matricula": "42-FF-74",
+      "motorista": "ADRIANO MACHADO",
+      "tipo_viatura": "quatro-eixos",
+      "sede": "Tojal"
+    },
+    {
+      "matricula": "BG-50-ZE",
+      "motorista": "CARLOS CEREJO",
+      "tipo_viatura": "tres-eixos",
+      "sede": "Tojal"
+    },
+    {
+      "matricula": "BG-57-ZE",
+      "motorista": "MARIO GOMES",
+      "tipo_viatura": "tres-eixos",
+      "sede": "Tojal"
+    },
+    {
+      "matricula": "24-FA-85",
+      "motorista": "JOAO ALMEIDA",
+      "tipo_viatura": "tres-eixos",
+      "sede": "Tojal"
+    },
+    {
+      "matricula": "92-81-PA",
+      "motorista": "LUCAS BORGHI",
+      "tipo_viatura": "carro-agua",
+      "sede": "Tojal"
+    },
+    {
+      "matricula": "29-15-ZF",
+      "motorista": "PAULO FRITZ",
+      "tipo_viatura": "carro-cola",
+      "sede": "Tojal"
+    },
+    {
+      "matricula": "19-FT-63",
+      "motorista": "TIAGO FARIA",
+      "tipo_viatura": "carro-cola",
+      "sede": "Tojal"
+    },
+    {
+      "matricula": "25-ZO-44",
+      "motorista": "ADRIANO SOUSA",
+      "tipo_viatura": "carro-grua",
+      "sede": "Tojal"
+    },
+    {
+      "matricula": "AD-27-MD",
+      "motorista": "JOSE SANTOS",
+      "tipo_viatura": "carro-grua",
+      "sede": "Tojal"
+    },
+    {
+      "matricula": "BH-50-VS",
+      "motorista": "RICARDO MACHADO",
+      "tipo_viatura": "carro-grua",
+      "sede": "Tojal"
+    }
+  ]
+}

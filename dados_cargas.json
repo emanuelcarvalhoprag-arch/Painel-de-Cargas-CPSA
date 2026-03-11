@@ -1,0 +1,1446 @@
+{
+  "dados": [
+    {
+      "Realizado?": "completo",
+      "Apoio CPSA": "FALSE",
+      "Nº RO": "656",
+      "Data do Pedido": "24/11/2025",
+      "Data de Entrega": "",
+      "Nº Obra": "2448",
+      "Local de Carga": "Tojal",
+      "Local de Descarga": "Montijo",
+      "Material": "Pilar Betão Vedação 3100x250x250mm c/ Encaixe Pain\nPainel Vedação Betão 3000x1300x90mm ",
+      "Quantidade a entregar": "100\r\n100",
+      "Unidade": "UnUn",
+      "Nº de Cargas": "21",
+      "OBS": "",
+      "Data Planeado": "10/12/2025",
+      "Data Realizado": "10/12/2025",
+      "Quantidade a Entregar": "100100",
+      "Observações": "",
+      "Data Recebido": "24/11/2025"
+    },
+    {
+      "Nº Obra": "2396",
+      "Nº RO": "684",
+      "Data do Pedido": "10/12/2025",
+      "Data de Entrega": "10/12/2025",
+      "Local de Carga": "NOF",
+      "Local de Descarga": "Campo Maior",
+      "OBS": "",
+      "Apoio CPSA": "FALSE",
+      "Realizado?": "completo",
+      "Data Planeado": "11/12/2025",
+      "Data Realizado": "11/12/2025",
+      "Quantidade a Entregar": "1313",
+      "Observações": "",
+      "Nº de Cargas": "21",
+      "Tipo de Carro": "Especial - Porta-Máquinas",
+      "Material": "Boca Aterro c/ Base Manilha 500 (13 Un)\nCaixa Betão NR2 s/ fundo 1200x750x1000 (13 Un)",
+      "Quantidade a entregar": "13\n13",
+      "Unidade": "UnUn",
+      "Data Recebido": "10/12/2025"
+    },
+    {
+      "Nº Obra": "2307",
+      "Nº RO": "686",
+      "Data do Pedido": "11/12/2025",
+      "Data de Entrega": "11/12/2025",
+      "Local de Carga": "Artecimel",
+      "Local de Descarga": "Arruda dos Vinhos",
+      "OBS": "MATERIAL JÁ SE ENCONTRA NO TOJAL",
+      "Apoio CPSA": "FALSE",
+      "Realizado?": "pendente",
+      "Data Planeado": "",
+      "Data Realizado": "13/02/2026",
+      "Quantidade a Entregar": "36",
+      "Observações": "MATERIAL JÁ SE ENCONTRA NO TOJAL",
+      "Nº de Cargas": "21",
+      "Tipo de Carro": "Especial - Porta-Máquinas",
+      "Material": "Tubo corrugado de 315 SN8 DURALIGHT",
+      "Quantidade a entregar": "36",
+      "Unidade": "M",
+      "Tipo de Serviço": "Transporte",
+      "Matrícula": "75-ZS-76",
+      "Data Fim": "",
+      "Data Recebido": "11/12/2025",
+      "Tipo de Viatura": "",
+      "Duração": "",
+      "Urgente": "",
+      "Km Carregados": "",
+      "Km Percorridos": "",
+      "Horas Trabalhadas": "",
+      "Horas Disponibilidade": "",
+      "Realizado Por": "75-ZS-76",
+      "_Rotas": [
+        "Tojal"
+      ],
+      "Encarregado": "N/A",
+      "Planeado Matricula": "",
+      "Planeado Data": "",
+      "Justificacao Desatribuicao": "teste 3",
+      "_HistoricoJustificacoes": [
+        {
+          "timestamp": "2026-02-13T08:53:30.760Z",
+          "data": "13/02/2026",
+          "hora": "08:53",
+          "tipo": "desatribuicao",
+          "justificacao": "Indicação de X",
+          "contexto": {
+            "matricula_origem": "BG-52-ZE",
+            "destino": "pendentes"
+          }
+        },
+        {
+          "timestamp": "2026-02-13T09:01:25.460Z",
+          "data": "13/02/2026",
+          "hora": "09:01",
+          "tipo": "desatribuicao",
+          "justificacao": "Indicação de X",
+          "contexto": {
+            "matricula_origem": "BG-52-ZE",
+            "destino": "pendentes"
+          }
+        },
+        {
+          "timestamp": "2026-02-13T09:38:38.007Z",
+          "data": "13/02/2026",
+          "hora": "09:38",
+          "tipo": "desatribuicao",
+          "justificacao": "teste",
+          "contexto": {
+            "matricula_origem": "BG-52-ZE",
+            "destino": "pendentes"
+          }
+        },
+        {
+          "timestamp": "2026-02-13T10:02:33.556Z",
+          "data": "13/02/2026",
+          "hora": "10:02",
+          "tipo": "excesso_horas",
+          "justificacao": "teste 1",
+          "contexto": {
+            "matricula": "BG-52-ZE",
+            "data_planeado": "16/02/2026",
+            "horas_previstas": 12,
+            "limite_horas": 10
+          }
+        },
+        {
+          "timestamp": "2026-02-13T10:03:17.677Z",
+          "data": "13/02/2026",
+          "hora": "10:03",
+          "tipo": "desatribuicao",
+          "justificacao": "teste 2",
+          "contexto": {
+            "matricula_origem": "BG-52-ZE",
+            "destino": "pendentes"
+          }
+        },
+        {
+          "timestamp": "2026-02-13T10:55:13.923Z",
+          "data": "13/02/2026",
+          "hora": "10:55",
+          "tipo": "desatribuicao",
+          "justificacao": "teste 3",
+          "contexto": {
+            "matricula_origem": "BG-52-ZE",
+            "destino": "pendentes"
+          }
+        },
+        {
+          "timestamp": "2026-02-13T10:59:12.785Z",
+          "data": "13/02/2026",
+          "hora": "10:59",
+          "tipo": "desatribuicao",
+          "justificacao": "teste 3",
+          "contexto": {
+            "matricula_origem": "BG-52-ZE",
+            "destino": "pendentes"
+          }
+        },
+        {
+          "timestamp": "2026-02-13T11:11:47.016Z",
+          "data": "13/02/2026",
+          "hora": "11:11",
+          "tipo": "desatribuicao",
+          "justificacao": "teste 3",
+          "contexto": {
+            "matricula_origem": "BG-52-ZE",
+            "destino": "pendentes"
+          }
+        },
+        {
+          "timestamp": "2026-02-13T11:54:08.095Z",
+          "data": "13/02/2026",
+          "hora": "11:54",
+          "tipo": "desatribuicao",
+          "justificacao": "teste 3",
+          "contexto": {
+            "matricula_origem": "BG-52-ZE",
+            "destino": "pendentes"
+          }
+        },
+        {
+          "timestamp": "2026-02-26T15:44:06.599Z",
+          "data": "26/02/2026",
+          "hora": "15:44",
+          "tipo": "desatribuicao",
+          "justificacao": "teste 3",
+          "contexto": {
+            "matricula_origem": "BG-52-ZE",
+            "destino": "pendentes"
+          }
+        }
+      ],
+      "Horas Planeadas": "5",
+      "Justificacao Excesso Horas": "teste 1",
+      "Tipo de Transporte": "Semi-Reboque Caixote",
+      "Data Concluído": "13/02/2026",
+      "Data Tratado": "13/02/2026"
+    },
+    {
+      "Nº Obra": "N/A",
+      "Nº RO": "Ana Rita",
+      "Data do Pedido": "11/12/2025",
+      "Data de Entrega": "",
+      "Local de Carga": "A16 Ascendi",
+      "Local de Descarga": "Alenquer",
+      "OBS": "Retoma dia 5 de Janeiro",
+      "Apoio CPSA": "FALSE",
+      "Realizado?": "completo",
+      "Data Planeado": "23/12/2025",
+      "Data Realizado": "23/12/2025",
+      "Quantidade a Entregar": "Semana Toda",
+      "Observações": "Retoma dia 5 de Janeiro",
+      "Nº de Cargas": "21",
+      "Tipo de Carro": "Basculante - Semi-Reboque",
+      "Material": "Frezado (Semana Toda)",
+      "Quantidade a entregar": "Semana Toda",
+      "Unidade": "",
+      "Data Recebido": "11/12/2025"
+    },
+    {
+      "Nº Obra": "2400",
+      "Nº RO": "688",
+      "Data do Pedido": "12/12/2025",
+      "Data de Entrega": "12/12/2025",
+      "Local de Carga": "NOF",
+      "Local de Descarga": "Salvaterra de Magos",
+      "OBS": "",
+      "Apoio CPSA": "FALSE",
+      "Realizado?": "completo",
+      "Data Planeado": "22/12/2025",
+      "Data Realizado": "22/12/2025",
+      "Quantidade a Entregar": "1111",
+      "Observações": "",
+      "Nº de Cargas": "21",
+      "Tipo de Carro": "Especial - Carro-Grua, Especial - Porta-Máquinas, Especial - Estrado",
+      "Material": "Frente Marco de ventosa (1 Un)\nTraseira Marco de ventosa (1 Un)\nFundo Marco de ventosa (1 Un)\nTampa Marco de ventosa (1 Un)",
+      "Quantidade a entregar": "1\n1\n1\n1",
+      "Unidade": "UnUnUnUn",
+      "Data Recebido": "12/12/2025"
+    },
+    {
+      "Nº Obra": "401",
+      "Nº RO": "Mario Leal",
+      "Data do Pedido": "16/12/2025",
+      "Data de Entrega": "16/12/2025",
+      "Local de Carga": "Tojal",
+      "Local de Descarga": "Quinta do Brejo",
+      "OBS": "",
+      "Apoio CPSA": "FALSE",
+      "Realizado?": "completo",
+      "Data Planeado": "16/12/2025",
+      "Data Realizado": "22/12/2025",
+      "Quantidade a Entregar": "1",
+      "Observações": "",
+      "Nº de Cargas": "21",
+      "Tipo de Carro": "Especial - Carro-Grua",
+      "Material": "Serviço Em Obra",
+      "Quantidade a entregar": "1",
+      "Unidade": "Un",
+      "Tipo de Serviço": "Transporte + Obra",
+      "Matrícula": "BH50VS",
+      "Horas Planeadas": "8",
+      "Data Fim": "",
+      "Data Recebido": "16/12/2025",
+      "Tipo de Viatura": "",
+      "Duração": ""
+    },
+    {
+      "Nº Obra": "2306",
+      "Nº RO": "Email Fabio Lourenço",
+      "Data do Pedido": "18/12/2025",
+      "Data de Entrega": "18/12/2025",
+      "Local de Carga": "Tojal",
+      "Local de Descarga": "Ruela (https://maps.app.goo.gl/o8jvJXfs7sbALVAj8)",
+      "OBS": "",
+      "Apoio CPSA": "FALSE",
+      "Realizado?": "completo",
+      "Data Planeado": "05/01/2026",
+      "Data Realizado": "05/01/2026",
+      "Quantidade a Entregar": "1",
+      "Observações": "",
+      "Nº de Cargas": "21",
+      "Tipo de Carro": "Especial - Carro-Grua, Especial - Porta-Máquinas, Especial - Estrado",
+      "Material": "Gerador 70KVA (1 Un)",
+      "Quantidade a entregar": "1",
+      "Unidade": "Un",
+      "Data Recebido": "18/12/2025"
+    },
+    {
+      "Nº Obra": "005",
+      "Nº RO": "696",
+      "Data do Pedido": "19/12/2025",
+      "Data de Entrega": "05/01/2026",
+      "Local de Carga": "Armazém Tojal",
+      "Local de Descarga": "ACJ Silva, Corroios (https://maps.app.goo.gl/c9iSums3gra6bPNB8)",
+      "OBS": "",
+      "Apoio CPSA": "FALSE",
+      "Realizado?": "completo",
+      "Data Planeado": "05/01/2026",
+      "Data Realizado": "05/01/2026",
+      "Quantidade a Entregar": "ABS. 100L",
+      "Observações": "",
+      "Nº de Cargas": "21",
+      "Tipo de Carro": "Especial - Carro-Grua, Especial - Porta-Máquinas, Especial - Estrado",
+      "Material": "PANOS ABSORVENTE UNIVERSAL 50 * 40 CM",
+      "Quantidade a entregar": "6",
+      "Unidade": "Un",
+      "Data Recebido": "19/12/2025"
+    },
+    {
+      "Data Recebido": "12/12/2025",
+      "Data de Entrega": "01/03/2026",
+      "Nº Obra": "Quinta do Brejo",
+      "Nº RO": "",
+      "Local de Carga": "Tojal",
+      "Local de Descarga": "Quinta do Brejo",
+      "Material": "Painel Vedação Betão 3000x1300x90mm (58 Un)\nPilar Betão Vedação 3600x250x250mm (36 Un)",
+      "Quantidade a Entregar": "5836",
+      "Observações": "",
+      "Realizado?": "pendente",
+      "Data Planeado": "",
+      "Data Realizado": "",
+      "_HistoricoEntregas": [
+        {
+          "data": "08/01/2026",
+          "realizadoPor": "BH-50-VS - RICARDO MACHADO",
+          "materiais": [
+            {
+              "nome": "Painel Vedação Betão 3000x1300x90mm",
+              "qtdEntregue": 24,
+              "unidade": "Un"
+            },
+            {
+              "nome": "Pilar Betão Vedação 3600x250x250mm",
+              "qtdEntregue": 14,
+              "unidade": "Un"
+            }
+          ]
+        },
+        {
+          "data": "13/01/2026",
+          "realizadoPor": "BH-50-VS - RICARDO MACHADO",
+          "materiais": [
+            {
+              "nome": "Painel Vedação Betão 3000x1300x90mm",
+              "qtdEntregue": 16,
+              "unidade": "Un"
+            },
+            {
+              "nome": "Pilar Betão Vedação 3600x250x250mm",
+              "qtdEntregue": 4,
+              "unidade": "Un"
+            }
+          ]
+        }
+      ],
+      "Data do Pedido": "12/12/2025",
+      "Unidade": "",
+      "OBS": "",
+      "Tipo de Transporte": "Grua",
+      "Km Carregados": "",
+      "Km Percorridos": "",
+      "Horas Trabalhadas": "",
+      "Horas Disponibilidade": "",
+      "_QuantidadesOriginais": {
+        "Painel Vedação Betão 3000x1300x90mm": {
+          "quantidade": 98,
+          "unidade": "Un"
+        },
+        "Pilar Betão Vedação 3600x250x250mm": {
+          "quantidade": 54,
+          "unidade": "Un"
+        }
+      },
+      "Realizado Por": ""
+    },
+    {
+      "Data Recebido": "12/01/2026",
+      "Data de Entrega": "15/01/2026",
+      "Nº Obra": "2451",
+      "Nº RO": "13",
+      "Local de Carga": "NOF",
+      "Local de Descarga": "Óbidos",
+      "Material": "ANEL DN1250X1000 (16 Un) (12 Un)",
+      "Quantidade a Entregar": "12",
+      "Observações": "A pedido do Engº Nelson Delgado - Reagendar para Quinta-feira 15/01/2026",
+      "Realizado?": "pendente",
+      "Data Planeado": "13/02/2026",
+      "Data Realizado": "",
+      "Data do Pedido": "12/01/2026",
+      "Unidade": "",
+      "OBS": "A pedido do Engº Nelson Delgado - Reagendar para Quinta-feira 15/01/2026",
+      "Realizado Por": "AT-06-RJ - Miguel Quaresma",
+      "Matrícula": "AT-06-RJ - Miguel Quaresma",
+      "_QuantidadesFaltantes": [
+        {
+          "quantidade": 4,
+          "unidade": "Un",
+          "material": "Anel ø1250x500 Armado",
+          "quantidadePedida": 4,
+          "quantidadeEntregue": 0
+        },
+        {
+          "quantidade": 4,
+          "unidade": "Un",
+          "material": "Anel ø1250x1000 Furado",
+          "quantidadePedida": 4,
+          "quantidadeEntregue": 0
+        },
+        {
+          "quantidade": 12,
+          "unidade": "Un",
+          "material": "Caixa 400x400x450 s/fundo Armada",
+          "quantidadePedida": 12,
+          "quantidadeEntregue": 0
+        },
+        {
+          "quantidade": 12,
+          "unidade": "Un",
+          "material": "Caixa 600x600x500 s/fundo",
+          "quantidadePedida": 12,
+          "quantidadeEntregue": 0
+        },
+        {
+          "quantidade": 26,
+          "unidade": "Un",
+          "material": "Caixa 800x800x500 s/fundo",
+          "quantidadePedida": 26,
+          "quantidadeEntregue": 0
+        },
+        {
+          "quantidade": 9,
+          "unidade": "Un",
+          "material": "Anel ø1250x1000 Armado",
+          "quantidadePedida": 9,
+          "quantidadeEntregue": 0
+        },
+        {
+          "quantidade": 4,
+          "unidade": "Un",
+          "material": "Cúpula Excêntrica DN600x1000x1250",
+          "quantidadePedida": 4,
+          "quantidadeEntregue": 0
+        }
+      ],
+      "_HistoricoEntregas": [
+        {
+          "data": "15/01/2026",
+          "realizadoPor": "AJ-48-BP - RICARDO FIGUEIRA",
+          "materiais": [
+            {
+              "nome": "ANEL DN1500X500 (DN1700 - EXTERIOR) (8 Un)",
+              "qtdEntregue": 8,
+              "unidade": "Un"
+            },
+            {
+              "nome": "ANEL DN1500X500 (DN1700 - EXTERIOR) FURADO DRENO (8 Un)",
+              "qtdEntregue": 8,
+              "unidade": "Un"
+            },
+            {
+              "nome": "ANEL DN1250X500 (8 Un)",
+              "qtdEntregue": 4,
+              "unidade": "Un"
+            },
+            {
+              "nome": "ANEL DN1250X1000 (16 Un)",
+              "qtdEntregue": 2,
+              "unidade": "Un"
+            },
+            {
+              "nome": "Caixa 400x400x450 s/fundo (12 Un)",
+              "qtdEntregue": 12,
+              "unidade": "Un"
+            },
+            {
+              "nome": "Caixa 600x600x500 s/fundo (12 Un)",
+              "qtdEntregue": 12,
+              "unidade": "Un"
+            },
+            {
+              "nome": "Caixa 800x800x500 s/fundo (26 Un)",
+              "qtdEntregue": 16,
+              "unidade": "Un"
+            }
+          ]
+        },
+        {
+          "data": "22/01/2026",
+          "realizadoPor": "74-TC-55 - MIGUEL QUARESMA",
+          "materiais": [
+            {
+              "nome": "ANEL DN1250X500 (8 Un)",
+              "qtdEntregue": 4,
+              "unidade": "Un"
+            },
+            {
+              "nome": "ANEL DN1250X1000 (16 Un)",
+              "qtdEntregue": 2,
+              "unidade": "Un"
+            },
+            {
+              "nome": "Caixa 800x800x500 s/fundo (26 Un)",
+              "qtdEntregue": 10,
+              "unidade": "Un"
+            }
+          ],
+          "kmCarregados": 0,
+          "kmPercorridos": 0,
+          "horasTrabalhadas": 0,
+          "horasDisponibilidade": 0
+        }
+      ],
+      "Tipo de Transporte": "Porta-Máquinas, Estrado",
+      "Km Carregados": "",
+      "Km Percorridos": "",
+      "Horas Trabalhadas": "",
+      "Horas Disponibilidade": "",
+      "_QuantidadesOriginais": {
+        "ANEL DN1250X500 (8 Un)": {
+          "quantidade": 8,
+          "unidade": "Un"
+        },
+        "ANEL DN1250X1000 (16 Un)": {
+          "quantidade": 16,
+          "unidade": "Un"
+        },
+        "Caixa 800x800x500 s/fundo (26 Un)": {
+          "quantidade": 26,
+          "unidade": "Un"
+        }
+      },
+      "_ParcialmenteEntregue": true,
+      "_EntregasParciais": [
+        {
+          "data": "22/01/2026",
+          "realizadoPor": "74-TC-55 - MIGUEL QUARESMA",
+          "materiais": [
+            {
+              "nome": "ANEL DN1250X500 (8 Un)",
+              "qtdEntregue": 4,
+              "unidade": "Un"
+            },
+            {
+              "nome": "ANEL DN1250X1000 (16 Un)",
+              "qtdEntregue": 2,
+              "unidade": "Un"
+            },
+            {
+              "nome": "Caixa 800x800x500 s/fundo (26 Un)",
+              "qtdEntregue": 10,
+              "unidade": "Un"
+            }
+          ],
+          "kmCarregados": 0,
+          "kmPercorridos": 0,
+          "horasTrabalhadas": 0,
+          "horasDisponibilidade": 0
+        }
+      ],
+      "Encarregado": "N/A",
+      "Planeado Matricula": "",
+      "Planeado Data": "",
+      "Justificacao Excesso Horas": "03",
+      "_HistoricoJustificacoes": [
+        {
+          "timestamp": "2026-02-13T09:00:45.159Z",
+          "data": "13/02/2026",
+          "hora": "09:00",
+          "tipo": "excesso_horas",
+          "justificacao": "É  necessario",
+          "contexto": {
+            "matricula": "BG-52-ZE",
+            "data_planeado": "16/02/2026",
+            "horas_previstas": 14,
+            "limite_horas": 10
+          }
+        },
+        {
+          "timestamp": "2026-02-13T09:01:36.936Z",
+          "data": "13/02/2026",
+          "hora": "09:01",
+          "tipo": "desatribuicao",
+          "justificacao": "ANULADO",
+          "contexto": {
+            "matricula_origem": "BG-52-ZE",
+            "destino": "pendentes"
+          }
+        },
+        {
+          "timestamp": "2026-02-13T09:38:42.500Z",
+          "data": "13/02/2026",
+          "hora": "09:38",
+          "tipo": "desatribuicao",
+          "justificacao": "teste",
+          "contexto": {
+            "matricula_origem": "BG-52-ZE",
+            "destino": "pendentes"
+          }
+        },
+        {
+          "timestamp": "2026-02-13T11:03:35.174Z",
+          "data": "13/02/2026",
+          "hora": "11:03",
+          "tipo": "desatribuicao",
+          "justificacao": "teste1",
+          "contexto": {
+            "matricula_origem": "BG-52-ZE",
+            "destino": "pendentes"
+          }
+        },
+        {
+          "timestamp": "2026-02-13T11:09:00.256Z",
+          "data": "13/02/2026",
+          "hora": "11:09",
+          "tipo": "desatribuicao",
+          "justificacao": "teste1",
+          "contexto": {
+            "matricula_origem": "BG-52-ZE",
+            "destino": "pendentes"
+          }
+        },
+        {
+          "timestamp": "2026-02-13T11:54:18.798Z",
+          "data": "13/02/2026",
+          "hora": "11:54",
+          "tipo": "desatribuicao",
+          "justificacao": "teste1",
+          "contexto": {
+            "matricula_origem": "BG-52-ZE",
+            "destino": "pendentes"
+          }
+        },
+        {
+          "timestamp": "2026-02-13T14:07:35.816Z",
+          "data": "13/02/2026",
+          "hora": "14:07",
+          "tipo": "desatribuicao",
+          "justificacao": "teste1",
+          "contexto": {
+            "matricula_origem": "BG-52-ZE",
+            "destino": "pendentes"
+          }
+        },
+        {
+          "timestamp": "2026-02-13T14:08:11.623Z",
+          "data": "13/02/2026",
+          "hora": "14:08",
+          "tipo": "excesso_horas",
+          "justificacao": "É  necessario",
+          "contexto": {
+            "matricula": "BG-52-ZE",
+            "data_planeado": "16/02/2026",
+            "horas_previstas": 13,
+            "limite_horas": 10
+          }
+        },
+        {
+          "timestamp": "2026-02-13T14:08:25.775Z",
+          "data": "13/02/2026",
+          "hora": "14:08",
+          "tipo": "desatribuicao",
+          "justificacao": "teste1",
+          "contexto": {
+            "matricula_origem": "BG-52-ZE",
+            "destino": "pendentes"
+          }
+        },
+        {
+          "timestamp": "2026-02-18T10:48:01.699Z",
+          "data": "18/02/2026",
+          "hora": "10:48",
+          "tipo": "excesso_horas",
+          "justificacao": "É  necessario",
+          "contexto": {
+            "matricula": "BG-52-ZE",
+            "data_planeado": "19/02/2026",
+            "horas_previstas": 11,
+            "limite_horas": 10
+          }
+        },
+        {
+          "timestamp": "2026-02-18T10:48:14.156Z",
+          "data": "18/02/2026",
+          "hora": "10:48",
+          "tipo": "excesso_horas",
+          "justificacao": "03",
+          "contexto": {
+            "matricula": "BG-52-ZE",
+            "data_planeado": "19/02/2026",
+            "horas_previstas": 11,
+            "limite_horas": 10
+          }
+        },
+        {
+          "timestamp": "2026-02-18T11:23:59.207Z",
+          "data": "18/02/2026",
+          "hora": "11:23",
+          "tipo": "desatribuicao",
+          "justificacao": "teste1",
+          "contexto": {
+            "matricula_origem": "BG-52-ZE",
+            "destino": "pendentes"
+          }
+        },
+        {
+          "timestamp": "2026-02-18T12:24:22.507Z",
+          "data": "18/02/2026",
+          "hora": "12:24",
+          "tipo": "desatribuicao",
+          "justificacao": "teste1",
+          "contexto": {
+            "matricula_origem": "BG-52-ZE",
+            "destino": "pendentes"
+          }
+        }
+      ],
+      "Justificacao Desatribuicao": "teste1",
+      "Horas Planeadas": "1"
+    },
+    {
+      "Data Recebido": "14/01/2026",
+      "Data de Entrega": "15/01/2026",
+      "Nº Obra": "2370",
+      "Nº RO": "17",
+      "Local de Carga": "Cerâmica F. Santiago",
+      "Local de Descarga": "Óbidos Westcliffs",
+      "Material": "Tijolo 30x20x11cm (1 Un) (1 Un)\nTijolo 30x20x15cm (1 Un) (1 Un)\nTijolo 30x20x20cm (1 Un) (1 Un)\nTijolo 30x20x07 (1 Un) (1 Un)\nTotal de Paletes (122 Un) (122 Un)",
+      "Quantidade a Entregar": "8 352 Un8 400 Un2 016 Un4 320 Un122 Un",
+      "Observações": "",
+      "Realizado?": "pendente",
+      "Data Planeado": "",
+      "Data Realizado": "16/02/2026",
+      "Data do Pedido": "14/01/2026",
+      "Unidade": "",
+      "OBS": "",
+      "Tipo de Transporte": "Porta-Máquinas",
+      "Km Carregados": "",
+      "Km Percorridos": "",
+      "Horas Trabalhadas": "",
+      "Horas Disponibilidade": "",
+      "Realizado Por": "",
+      "Matrícula": "AT-06-RJ - MIGUEL QUARESMA",
+      "_QuantidadesFaltantes": [
+        {
+          "quantidade": 1,
+          "unidade": "Un",
+          "material": "Tijolo 30x20x11cm",
+          "quantidadePedida": 1,
+          "quantidadeEntregue": 0
+        },
+        {
+          "quantidade": 1,
+          "unidade": "Un",
+          "material": "Tijolo 30x20x15cm",
+          "quantidadePedida": 1,
+          "quantidadeEntregue": 0
+        },
+        {
+          "quantidade": 1,
+          "unidade": "Un",
+          "material": "Tijolo 30x20x20cm",
+          "quantidadePedida": 1,
+          "quantidadeEntregue": 0
+        },
+        {
+          "quantidade": 1,
+          "unidade": "Un",
+          "material": "Tijolo 30x20x07",
+          "quantidadePedida": 1,
+          "quantidadeEntregue": 0
+        },
+        {
+          "quantidade": 122,
+          "unidade": "Un",
+          "material": "Total de Paletes",
+          "quantidadePedida": 122,
+          "quantidadeEntregue": 0
+        }
+      ],
+      "Justificacao Excesso Horas": "É necessario",
+      "Planeado Matricula": "",
+      "Planeado Data": "",
+      "_HistoricoJustificacoes": [
+        {
+          "timestamp": "2026-02-13T09:35:33.103Z",
+          "data": "13/02/2026",
+          "hora": "09:35",
+          "tipo": "excesso_horas",
+          "justificacao": "É necessario",
+          "contexto": {
+            "matricula": "BG-52-ZE",
+            "data_planeado": "16/02/2026",
+            "horas_previstas": 15,
+            "limite_horas": 10
+          }
+        },
+        {
+          "timestamp": "2026-02-13T09:36:10.832Z",
+          "data": "13/02/2026",
+          "hora": "09:36",
+          "tipo": "desatribuicao",
+          "justificacao": "teste",
+          "contexto": {
+            "matricula_origem": "BG-52-ZE",
+            "destino": "pendentes"
+          }
+        },
+        {
+          "timestamp": "2026-02-13T11:03:39.677Z",
+          "data": "13/02/2026",
+          "hora": "11:03",
+          "tipo": "desatribuicao",
+          "justificacao": "teste1",
+          "contexto": {
+            "matricula_origem": "BG-52-ZE",
+            "destino": "pendentes"
+          }
+        },
+        {
+          "timestamp": "2026-02-26T15:44:28.204Z",
+          "data": "26/02/2026",
+          "hora": "15:44",
+          "tipo": "desatribuicao",
+          "justificacao": "teste1",
+          "contexto": {
+            "matricula_origem": "BG-52-ZE",
+            "destino": "pendentes"
+          }
+        }
+      ],
+      "Justificacao Desatribuicao": "teste1",
+      "Encarregado": "N/A",
+      "Data Concluído": "16/02/2026",
+      "Data Tratado": "16/02/2026"
+    },
+    {
+      "Data Recebido": "14/01/2026",
+      "Data de Entrega": "26/01/2026",
+      "Nº Obra": "2408",
+      "Nº RO": "19",
+      "Local de Carga": "NOF",
+      "Local de Descarga": "Tojal",
+      "Material": "MANILHA dn500x2000 ARMADURA ACO A500 CLASSE III (38 Un)\nJUNTA BORRACHA para MANILHA dn500 - ARPAO (38 Un)\nANEL DN1250X300 (2 Un)\nACRESCENTO CAIXA NR2 - 1200x750x400-ALTURA - S/ FU (16 Un)\nMANILHA dn400x2000 ARMADURA ACO A500 CLASSE V (26 Un)\nJUNTA BORRACHA para MANILHA dn400 - ARPAO (26 Un)\nANEL DN1000X500 (12 Un)\nCAIXA VISITA 300X300X350 SEM FUNDO (10 Un)\nMANILHA dn600x2000 ARMADURA ACO A500 CLASSE III (41 Un)\nJUNTA BORRACHA para MANILHA dn600 - ARPAO (41 Un)\nAnel Betão Normal DN1250x500 (14 Un)",
+      "Quantidade a Entregar": "38 Un38 Un2 Un16 Un26 Un26 Un12 Un10 Un41 Un41 Un14 Un",
+      "Observações": "",
+      "Realizado?": "pendente",
+      "Data Planeado": "",
+      "Data Realizado": "",
+      "Data do Pedido": "14/01/2026",
+      "Unidade": "",
+      "OBS": "",
+      "Tipo de Transporte": "Estrado/Porta-Maquinas",
+      "Km Carregados": "",
+      "Km Percorridos": "",
+      "Horas Trabalhadas": "",
+      "Horas Disponibilidade": ""
+    },
+    {
+      "Data Recebido": "15/01/2026",
+      "Data de Entrega": "15/01/2026",
+      "Nº Obra": "2451",
+      "Nº RO": "20",
+      "Local de Carga": "Artecimel",
+      "Local de Descarga": "Óbidos Westcliffs",
+      "Material": "Tubo de 110x6000 Junta Autoblocante PN10 (180 Metros) (180 Metros)\nTubo de 75x6000 Junta Autoblocante PN10 (36 Metros) (36 Metros)\nTubo de 90x6000 Junta Autoblocante PN10 (36 Metros) (36 Metros)",
+      "Quantidade a Entregar": "180 Metros36 Metros36 Metros",
+      "Observações": "",
+      "Realizado?": "pendente",
+      "Data Planeado": "",
+      "Data Realizado": "",
+      "Data do Pedido": "15/01/2026",
+      "Unidade": "",
+      "OBS": "",
+      "Tipo de Transporte": "Porta-Máquinas, Estrado",
+      "Km Carregados": "",
+      "Km Percorridos": "",
+      "Horas Trabalhadas": "",
+      "Horas Disponibilidade": "",
+      "Planeado Matricula": "",
+      "Planeado Data": "",
+      "Justificacao Excesso Horas": "teste02",
+      "_QuantidadesFaltantes": [
+        {
+          "quantidade": 180,
+          "unidade": "Metros",
+          "material": "Tubo de 110x6000 Junta Autoblocante PN10",
+          "quantidadePedida": 180,
+          "quantidadeEntregue": 0
+        },
+        {
+          "quantidade": 36,
+          "unidade": "Metros",
+          "material": "Tubo de 75x6000 Junta Autoblocante PN10",
+          "quantidadePedida": 36,
+          "quantidadeEntregue": 0
+        },
+        {
+          "quantidade": 36,
+          "unidade": "Metros",
+          "material": "Tubo de 90x6000 Junta Autoblocante PN10",
+          "quantidadePedida": 36,
+          "quantidadeEntregue": 0
+        }
+      ],
+      "Encarregado": "N/A",
+      "_HistoricoJustificacoes": [
+        {
+          "timestamp": "2026-02-18T10:47:23.684Z",
+          "data": "18/02/2026",
+          "hora": "10:47",
+          "tipo": "excesso_horas",
+          "justificacao": "E necessario",
+          "contexto": {
+            "matricula": "BG-52-ZE",
+            "data_planeado": "19/02/2026",
+            "horas_previstas": 11,
+            "limite_horas": 10
+          }
+        },
+        {
+          "timestamp": "2026-02-18T10:48:09.281Z",
+          "data": "18/02/2026",
+          "hora": "10:48",
+          "tipo": "excesso_horas",
+          "justificacao": "teste02",
+          "contexto": {
+            "matricula": "BG-52-ZE",
+            "data_planeado": "19/02/2026",
+            "horas_previstas": 11,
+            "limite_horas": 10
+          }
+        },
+        {
+          "timestamp": "2026-02-18T11:24:09.019Z",
+          "data": "18/02/2026",
+          "hora": "11:24",
+          "tipo": "desatribuicao",
+          "justificacao": "teste1",
+          "contexto": {
+            "matricula_origem": "BG-52-ZE",
+            "destino": "pendentes"
+          }
+        },
+        {
+          "timestamp": "2026-02-18T12:24:19.996Z",
+          "data": "18/02/2026",
+          "hora": "12:24",
+          "tipo": "desatribuicao",
+          "justificacao": "teste1",
+          "contexto": {
+            "matricula_origem": "BG-52-ZE",
+            "destino": "pendentes"
+          }
+        }
+      ],
+      "Justificacao Desatribuicao": "teste1"
+    },
+    {
+      "Data Recebido": "19/01/2026",
+      "Data de Entrega": "21/01/2026",
+      "Nº Obra": "2446",
+      "Nº RO": "36",
+      "Local de Carga": "Tojal",
+      "Local de Descarga": "EN8 - Gradil",
+      "Material": "Sinalização obra 1,300x2,500x0,300 (x Un)\nAcessorios de elevação  RD20 (4 Un)\nM - Direito 1,300x2,500x0,300 (3 Un)",
+      "Quantidade a Entregar": "x Un4 Un3 Un",
+      "Observações": "",
+      "Realizado?": "pendente",
+      "Data Planeado": "",
+      "Data Realizado": "",
+      "Data do Pedido": "19/01/2026",
+      "Unidade": "",
+      "OBS": "",
+      "Tipo de Transporte": "Estrado/Porta-Maquinas",
+      "Km Carregados": "",
+      "Km Percorridos": "",
+      "Horas Trabalhadas": "",
+      "Horas Disponibilidade": ""
+    },
+    {
+      "Data Recebido": "20/01/2026",
+      "Data de Entrega": "20/01/2026",
+      "Nº Obra": "2452",
+      "Nº RO": "43",
+      "Local de Carga": "Artecimel",
+      "Local de Descarga": "Armazém Tojal",
+      "Tipo de Transporte": "Porta-Máquinas, Estrado",
+      "Material": "Tampa D400 P/ CX NR1 Telecomunicações (2 Tampas) (2 Tampas)\nTubo corrugado de 315 SN8 DURALIGHT (402 M) (402 M)",
+      "Quantidade a Entregar": "8 Un402 M",
+      "Observações": "",
+      "Realizado?": "pendente",
+      "Data Planeado": "",
+      "Data Realizado": "",
+      "Encarregado": "N/A",
+      "Data do Pedido": "20/01/2026",
+      "Unidade": "",
+      "OBS": "",
+      "Km Carregados": "",
+      "Km Percorridos": "",
+      "Horas Trabalhadas": "",
+      "Horas Disponibilidade": "",
+      "Justificacao Excesso Horas": ".",
+      "_HistoricoJustificacoes": [
+        {
+          "timestamp": "2026-02-18T10:46:59.010Z",
+          "data": "18/02/2026",
+          "hora": "10:46",
+          "tipo": "excesso_horas",
+          "justificacao": ".",
+          "contexto": {
+            "matricula": "BG-52-ZE",
+            "data_planeado": "19/02/2026",
+            "horas_previstas": 11,
+            "limite_horas": 10
+          }
+        },
+        {
+          "timestamp": "2026-02-18T10:47:27.605Z",
+          "data": "18/02/2026",
+          "hora": "10:47",
+          "tipo": "excesso_horas",
+          "justificacao": ".",
+          "contexto": {
+            "matricula": "BG-52-ZE",
+            "data_planeado": "19/02/2026",
+            "horas_previstas": 11,
+            "limite_horas": 10
+          }
+        },
+        {
+          "timestamp": "2026-02-18T11:24:12.414Z",
+          "data": "18/02/2026",
+          "hora": "11:24",
+          "tipo": "desatribuicao",
+          "justificacao": "c",
+          "contexto": {
+            "matricula_origem": "BG-52-ZE",
+            "destino": "pendentes"
+          }
+        },
+        {
+          "timestamp": "2026-02-18T11:32:54.567Z",
+          "data": "18/02/2026",
+          "hora": "11:32",
+          "tipo": "excesso_horas",
+          "justificacao": ".",
+          "contexto": {
+            "matricula": "BG-52-ZE",
+            "data_planeado": "19/02/2026",
+            "horas_previstas": 11,
+            "limite_horas": 10
+          }
+        },
+        {
+          "timestamp": "2026-02-18T12:24:25.292Z",
+          "data": "18/02/2026",
+          "hora": "12:24",
+          "tipo": "desatribuicao",
+          "justificacao": "c",
+          "contexto": {
+            "matricula_origem": "BG-52-ZE",
+            "destino": "pendentes"
+          }
+        }
+      ],
+      "Planeado Matricula": "",
+      "Planeado Data": "",
+      "_QuantidadesFaltantes": [
+        {
+          "quantidade": 2,
+          "unidade": "Tampas",
+          "material": "Tampa D400 P/ CX NR1 Telecomunicações",
+          "quantidadePedida": 2,
+          "quantidadeEntregue": 0
+        },
+        {
+          "quantidade": 402,
+          "unidade": "M",
+          "material": "Tubo corrugado de 315 SN8 DURALIGHT",
+          "quantidadePedida": 402,
+          "quantidadeEntregue": 0
+        }
+      ],
+      "Justificacao Desatribuicao": "c"
+    },
+    {
+      "Data Recebido": "19/01/2026",
+      "Data de Entrega": "20/01/2026",
+      "Nº Obra": "2343",
+      "Nº RO": "42",
+      "Local de Carga": "Vedamisto",
+      "Local de Descarga": "Xévora 2343",
+      "Material": "Rede tremida Inox 304 M20 arame 2.0 mm (30 M2)",
+      "Quantidade a Entregar": "30",
+      "Observações": "",
+      "Realizado?": "pendente",
+      "Data Planeado": "",
+      "Data Realizado": "",
+      "_HistoricoEntregas": [
+        {
+          "data": "22/01/2026",
+          "realizadoPor": "BH-50-VS - RICARDO MACHADO",
+          "materiais": [
+            {
+              "nome": "ANILHA ABA LARGA DIN 9021 M5 INOX A2",
+              "qtdEntregue": 2000,
+              "unidade": "Un"
+            },
+            {
+              "nome": "TAPIT CINZENTO C/CÓNICA INOX A2 5X30",
+              "qtdEntregue": 2000,
+              "unidade": "Un"
+            }
+          ]
+        }
+      ],
+      "_ParcialmenteEntregue": true,
+      "_EntregasParciais": [
+        {
+          "data": "22/01/2026",
+          "realizadoPor": "BH-50-VS - RICARDO MACHADO",
+          "materiais": [
+            {
+              "nome": "ANILHA ABA LARGA DIN 9021 M5 INOX A2",
+              "qtdEntregue": 2000,
+              "unidade": "Un"
+            },
+            {
+              "nome": "TAPIT CINZENTO C/CÓNICA INOX A2 5X30",
+              "qtdEntregue": 2000,
+              "unidade": "Un"
+            }
+          ]
+        }
+      ],
+      "Data do Pedido": "19/01/2026",
+      "Unidade": "",
+      "OBS": "",
+      "Km Carregados": "",
+      "Km Percorridos": "",
+      "Horas Trabalhadas": "",
+      "Horas Disponibilidade": "",
+      "Realizado Por": "",
+      "Matrícula": "BH-50-VS - RICARDO MACHADO",
+      "_Rotas": [
+        "Tojal"
+      ],
+      "Planeado Matricula": "",
+      "Planeado Data": "",
+      "Encarregado": "N/A"
+    },
+    {
+      "Data Recebido": "21/01/2026",
+      "Data de Entrega": "21/01/2026",
+      "Nº Obra": "2403",
+      "Nº RO": "45",
+      "Local de Carga": "NOF",
+      "Local de Descarga": "Óbidos, Surf Park",
+      "Tipo de Transporte": "Estrado/Porta-Maquinas",
+      "Material": "Anel Betão Normal DN1000x500 (12 Un) (12 Un)\nAnel Betão Normal DN1000x300 (8 Un) (8 Un)\nCúpula Excêntrica DN600x600x1000 (23 Un) (23 Un)\nAnel Betão Normal DN1250x1000 (12 Un) (12 Un)\nAnel Betão Normal DN1250x300 (4 Un) (4 Un)\nAnel Betão Normal DN1250x500 (12 Un) (12 Un)\nCúpula Excêntrica DN600x1000x1250 (12 Un) (12 Un)\nBloco Betão Curvo 15x20x40 (140 Un) (140 Un)\nAnel Betão Normal DN1000x1000 (23 Un) (23 Un)",
+      "Quantidade a Entregar": "12 Un8 Un23 Un12 Un4 Un12 Un12 Un140 Un23 Un",
+      "Observações": "",
+      "Realizado?": "pendente",
+      "Data Planeado": "",
+      "Data Realizado": "",
+      "Data do Pedido": "21/01/2026",
+      "Unidade": "",
+      "OBS": "",
+      "Km Carregados": "",
+      "Km Percorridos": "",
+      "Horas Trabalhadas": "",
+      "Horas Disponibilidade": "",
+      "Urgente": "",
+      "Realizado Por": "",
+      "Matrícula": "CPSA",
+      "_QuantidadesFaltantes": [
+        {
+          "quantidade": 12,
+          "unidade": "Un",
+          "material": "Anel Betão Normal DN1000x500",
+          "quantidadePedida": 12,
+          "quantidadeEntregue": 0
+        },
+        {
+          "quantidade": 8,
+          "unidade": "Un",
+          "material": "Anel Betão Normal DN1000x300",
+          "quantidadePedida": 8,
+          "quantidadeEntregue": 0
+        },
+        {
+          "quantidade": 23,
+          "unidade": "Un",
+          "material": "Cúpula Excêntrica DN600x600x1000",
+          "quantidadePedida": 23,
+          "quantidadeEntregue": 0
+        },
+        {
+          "quantidade": 12,
+          "unidade": "Un",
+          "material": "Anel Betão Normal DN1250x1000",
+          "quantidadePedida": 12,
+          "quantidadeEntregue": 0
+        },
+        {
+          "quantidade": 4,
+          "unidade": "Un",
+          "material": "Anel Betão Normal DN1250x300",
+          "quantidadePedida": 4,
+          "quantidadeEntregue": 0
+        },
+        {
+          "quantidade": 12,
+          "unidade": "Un",
+          "material": "Anel Betão Normal DN1250x500",
+          "quantidadePedida": 12,
+          "quantidadeEntregue": 0
+        },
+        {
+          "quantidade": 12,
+          "unidade": "Un",
+          "material": "Cúpula Excêntrica DN600x1000x1250",
+          "quantidadePedida": 12,
+          "quantidadeEntregue": 0
+        },
+        {
+          "quantidade": 140,
+          "unidade": "Un",
+          "material": "Bloco Betão Curvo 15x20x40",
+          "quantidadePedida": 140,
+          "quantidadeEntregue": 0
+        },
+        {
+          "quantidade": 23,
+          "unidade": "Un",
+          "material": "Anel Betão Normal DN1000x1000",
+          "quantidadePedida": 23,
+          "quantidadeEntregue": 0
+        }
+      ]
+    },
+    {
+      "Data Recebido": "23/01/2026",
+      "Data de Entrega": "22/01/2026",
+      "Nº Obra": "018",
+      "Nº RO": "47",
+      "Local de Carga": "Artecimel",
+      "Local de Descarga": "Tojal",
+      "Tipo de Transporte": "Grua, Estrado, Porta-Maquinas",
+      "Material": "Tubo corrugado de 315 SN8 DURALIGHT (50 M)\nTubo corrugado de 400 SN8 DURALIGHT (30 M)\nTubo corrugado de 200 SN8 DURALIGHT (60 M)",
+      "Quantidade a Entregar": "50 M30 M60 M",
+      "Observações": "",
+      "Realizado?": "pendente",
+      "Data Planeado": "",
+      "Data Realizado": "",
+      "Data do Pedido": "23/01/2026",
+      "Unidade": "",
+      "OBS": "",
+      "Km Carregados": "",
+      "Km Percorridos": "",
+      "Horas Trabalhadas": "",
+      "Horas Disponibilidade": ""
+    },
+    {
+      "Data Recebido": "23/01/2026",
+      "Data de Entrega": "",
+      "Nº Obra": "2404",
+      "Nº RO": "48",
+      "Local de Carga": "NOF",
+      "Local de Descarga": "Évora",
+      "Tipo de Transporte": "Grua, Estrado, Porta-Maquinas",
+      "Material": "Anel Betão Normal DN1250x300 (4 Un)",
+      "Quantidade a Entregar": "4 Un",
+      "Observações": "",
+      "Realizado?": "pendente",
+      "Data Planeado": "",
+      "Data Realizado": "",
+      "Planeado Matricula": "",
+      "Planeado Data": ""
+    },
+    {
+      "Data Recebido": "22/01/2026",
+      "Data de Entrega": "26/01/2026",
+      "Nº Obra": "2396",
+      "Nº RO": "49",
+      "Local de Carga": "Tojal e NOF",
+      "Local de Descarga": "Campo Maior",
+      "Tipo de Transporte": "Grua, Estrado, Porta-Maquinas",
+      "Material": "Tubo Dreno DN200 SN2 c/filtro - Rolo 50mts (750 M)\nBoca Aterro s/ Base Manilha 800 (2 Un)\nCúpula Excêntrica DN600x600x1000 (1 Un)",
+      "Quantidade a Entregar": "750 M\n2 Un\n1 Un",
+      "Observações": "",
+      "Realizado?": "pendente",
+      "Data Planeado": "",
+      "Data Realizado": ""
+    },
+    {
+      "Data Recebido": "23/01/2026",
+      "Data de Entrega": "26/01/2026",
+      "Nº Obra": "2397",
+      "Nº RO": "50",
+      "Local de Carga": "Tojal e Sobrissul",
+      "Local de Descarga": "Ponte de Alcorrêgo",
+      "Tipo de Transporte": "Grua, Estrado, Porta-Maquinas",
+      "Material": "Materiais Diversos RO50+BOX'S 1 E 4 (1 Un)",
+      "Quantidade a Entregar": "1 Un",
+      "Observações": "",
+      "Realizado?": "pendente",
+      "Data Planeado": "",
+      "Data Realizado": "",
+      "Data do Pedido": "23/01/2026",
+      "Unidade": "",
+      "OBS": "",
+      "Km Carregados": "",
+      "Km Percorridos": "",
+      "Horas Trabalhadas": "",
+      "Horas Disponibilidade": ""
+    },
+    {
+      "Data Recebido": "23/01/2026",
+      "Data de Entrega": "02/02/2026",
+      "Nº Obra": "2408",
+      "Nº RO": "51",
+      "Local de Carga": "Tojal",
+      "Local de Descarga": "Escola Porto de Mós",
+      "Tipo de Transporte": "Grua, Estrado, Porta-Maquinas",
+      "Material": "Materiais Diversos (1 Un)\nContentor Ferramenteiro N º45 (1 Un)\nContentor WC nº 108 (1 Un)\nContentor Escritorio nº67 (1 Un)",
+      "Quantidade a Entregar": "1 Un1 Un1 Un1 Un",
+      "Observações": "A pedido do Engº João Freire, adiamento da carga para dia 02/02",
+      "Realizado?": "pendente",
+      "Data Planeado": "",
+      "Data Realizado": "",
+      "Data do Pedido": "23/01/2026",
+      "Unidade": "",
+      "OBS": "A pedido do Engº João Freire, adiamento da carga para dia 02/02",
+      "Km Carregados": "",
+      "Km Percorridos": "",
+      "Horas Trabalhadas": "",
+      "Horas Disponibilidade": ""
+    },
+    {
+      "Data Recebido": "26/01/2026",
+      "Data de Entrega": "26/01/2026",
+      "Nº Obra": "2435",
+      "Nº RO": "57",
+      "Local de Carga": "NOF",
+      "Local de Descarga": "Tojal",
+      "Tipo de Transporte": "Estrado/Porta-Maquinas",
+      "Material": "Manilha Betão Simples DN400x1000 (43 Un)",
+      "Quantidade a Entregar": "43 Un",
+      "Observações": "",
+      "Realizado?": "pendente",
+      "Data Planeado": "",
+      "Data Realizado": ""
+    },
+    {
+      "Data Recebido": "27/01/2026",
+      "Data de Entrega": "01/02/2026",
+      "Nº Obra": "019",
+      "Nº RO": "Mário Leal",
+      "Local de Carga": "Alenquer",
+      "Local de Descarga": "Tojal",
+      "Tipo de Transporte": "Estrado, Porta-Maquinas",
+      "Material": "Maciços (3 Cargas)",
+      "Quantidade a Entregar": "3 Cargas",
+      "Observações": "",
+      "Realizado?": "pendente",
+      "Data Planeado": "",
+      "Data Realizado": ""
+    },
+    {
+      "Data Recebido": "02/02/2026",
+      "Data de Entrega": "02/02/2026",
+      "Nº Obra": "018",
+      "Nº RO": "64",
+      "Local de Carga": "Cerâmica F. Santiago",
+      "Local de Descarga": "Tojal",
+      "Tipo de Transporte": "Grua, Estrado, Porta-Maquinas",
+      "Material": "Tijolo 30x20x20cm (576 Un)\nTijolo 30x20x15cm (672 Un)\nPaletes (11 Un)",
+      "Quantidade a Entregar": "576 Un\n672 Un\n11 Un",
+      "Observações": "",
+      "Realizado?": "pendente",
+      "Data Planeado": "",
+      "Data Realizado": ""
+    },
+    {
+      "Data Recebido": "02/02/2026",
+      "Data de Entrega": "10/02/2026",
+      "Nº Obra": "2371",
+      "Nº RO": "64",
+      "Local de Carga": "Cerâmica F. Santiago",
+      "Local de Descarga": "Almada",
+      "Tipo de Transporte": "Grua, Estrado, Porta-Maquinas",
+      "Material": "Tijolo 30x20x11cm (696 Un)\nPaletes (3 Un)",
+      "Quantidade a Entregar": "696 Un3 Un ",
+      "Observações": "Fornecedor não tem tijolo de 11",
+      "Realizado?": "pendente",
+      "Data Planeado": "",
+      "Data Realizado": "",
+      "Data do Pedido": "02/02/2026",
+      "Unidade": "",
+      "OBS": "Fornecedor não tem tijolo de 11",
+      "Km Carregados": "",
+      "Km Percorridos": "",
+      "Horas Trabalhadas": "",
+      "Horas Disponibilidade": "",
+      "Realizado Por": "",
+      "Matrícula": "AJ-48-BP - RICARDO FIGUEIRA"
+    },
+    {
+      "Data Recebido": "03/02/2026",
+      "Data de Entrega": "03/02/2026",
+      "Nº Obra": "2215",
+      "Nº RO": "67",
+      "Local de Carga": "Artecimel",
+      "Local de Descarga": "Marinha Grande Escola Lis",
+      "Tipo de Transporte": "Grua",
+      "Material": "Tubo corrugado 125 Classe N vara vermelho (42 M)",
+      "Quantidade a Entregar": "42 M",
+      "Observações": "",
+      "Realizado?": "pendente",
+      "Data Planeado": "",
+      "Data Realizado": ""
+    },
+    {
+      "Data Recebido": "04/02/2026",
+      "Data de Entrega": "06/02/2026",
+      "Nº Obra": "2451",
+      "Nº RO": "73",
+      "Local de Carga": "NOF",
+      "Local de Descarga": "Óbidos",
+      "Tipo de Transporte": "Grua, Estrado, Porta-Maquinas",
+      "Material": "TAMPA DN1700X180MM-ESP 2M.F.10 COM FURO 600 (2 Un)\nTAMPA DN1450X180MM ESP 2M.F.10 FURO DN600 (4 Un)",
+      "Quantidade a Entregar": "2 Un\n4 Un",
+      "Observações": "",
+      "Realizado?": "pendente",
+      "Data Planeado": "",
+      "Data Realizado": ""
+    }
+  ],
+  "lastFile": null,
+  "lastUpdated": "2026-02-26T15:44:28.353103"
+}

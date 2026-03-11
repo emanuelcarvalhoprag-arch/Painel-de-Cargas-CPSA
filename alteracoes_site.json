@@ -1,0 +1,764 @@
+{
+  "lastUpdated": "2026-02-26T15:44:28.365Z",
+  "registos": {
+    "2448|pilar betão vedação 3100x250x250mm c/ encaixe pain\npainel vedação betão 3000x1300x90mm||tojal|montijo|656": {
+      "Realizado?": "completo",
+      "Data Planeado": "10/12/2025",
+      "Planeado Matricula": null,
+      "Planeado Data": null,
+      "Justificacao Excesso Horas": null,
+      "Justificacao Desatribuicao": null,
+      "_HistoricoJustificacoes": null,
+      "Data Realizado": "10/12/2025",
+      "Quantidade a Entregar": "100100",
+      "Observações": ""
+    },
+    "2396|boca aterro c/ base manilha 500 (13 un)\ncaixa betão nr2 s/ fundo 1200x750x1000 (13 un)|10/12/2025|nof|campo maior|684": {
+      "Realizado?": "completo",
+      "Data Planeado": "11/12/2025",
+      "Planeado Matricula": null,
+      "Planeado Data": null,
+      "Justificacao Excesso Horas": null,
+      "Justificacao Desatribuicao": null,
+      "_HistoricoJustificacoes": null,
+      "Data Realizado": "11/12/2025",
+      "Quantidade a Entregar": "1313",
+      "Observações": ""
+    },
+    "2307|tubo corrugado de 315 sn8 duralight|11/12/2025|artecimel|arruda dos vinhos|686": {
+      "Realizado?": "pendente",
+      "Data Planeado": "",
+      "Planeado Matricula": "",
+      "Planeado Data": "",
+      "Justificacao Excesso Horas": "teste 1",
+      "Justificacao Desatribuicao": "teste 3",
+      "_HistoricoJustificacoes": [
+        {
+          "timestamp": "2026-02-13T08:53:30.760Z",
+          "data": "13/02/2026",
+          "hora": "08:53",
+          "tipo": "desatribuicao",
+          "justificacao": "Indicação de X",
+          "contexto": {
+            "matricula_origem": "BG-52-ZE",
+            "destino": "pendentes"
+          }
+        },
+        {
+          "timestamp": "2026-02-13T09:01:25.460Z",
+          "data": "13/02/2026",
+          "hora": "09:01",
+          "tipo": "desatribuicao",
+          "justificacao": "Indicação de X",
+          "contexto": {
+            "matricula_origem": "BG-52-ZE",
+            "destino": "pendentes"
+          }
+        },
+        {
+          "timestamp": "2026-02-13T09:38:38.007Z",
+          "data": "13/02/2026",
+          "hora": "09:38",
+          "tipo": "desatribuicao",
+          "justificacao": "teste",
+          "contexto": {
+            "matricula_origem": "BG-52-ZE",
+            "destino": "pendentes"
+          }
+        },
+        {
+          "timestamp": "2026-02-13T10:02:33.556Z",
+          "data": "13/02/2026",
+          "hora": "10:02",
+          "tipo": "excesso_horas",
+          "justificacao": "teste 1",
+          "contexto": {
+            "matricula": "BG-52-ZE",
+            "data_planeado": "16/02/2026",
+            "horas_previstas": 12,
+            "limite_horas": 10
+          }
+        },
+        {
+          "timestamp": "2026-02-13T10:03:17.677Z",
+          "data": "13/02/2026",
+          "hora": "10:03",
+          "tipo": "desatribuicao",
+          "justificacao": "teste 2",
+          "contexto": {
+            "matricula_origem": "BG-52-ZE",
+            "destino": "pendentes"
+          }
+        },
+        {
+          "timestamp": "2026-02-13T10:55:13.923Z",
+          "data": "13/02/2026",
+          "hora": "10:55",
+          "tipo": "desatribuicao",
+          "justificacao": "teste 3",
+          "contexto": {
+            "matricula_origem": "BG-52-ZE",
+            "destino": "pendentes"
+          }
+        },
+        {
+          "timestamp": "2026-02-13T10:59:12.785Z",
+          "data": "13/02/2026",
+          "hora": "10:59",
+          "tipo": "desatribuicao",
+          "justificacao": "teste 3",
+          "contexto": {
+            "matricula_origem": "BG-52-ZE",
+            "destino": "pendentes"
+          }
+        },
+        {
+          "timestamp": "2026-02-13T11:11:47.016Z",
+          "data": "13/02/2026",
+          "hora": "11:11",
+          "tipo": "desatribuicao",
+          "justificacao": "teste 3",
+          "contexto": {
+            "matricula_origem": "BG-52-ZE",
+            "destino": "pendentes"
+          }
+        },
+        {
+          "timestamp": "2026-02-13T11:54:08.095Z",
+          "data": "13/02/2026",
+          "hora": "11:54",
+          "tipo": "desatribuicao",
+          "justificacao": "teste 3",
+          "contexto": {
+            "matricula_origem": "BG-52-ZE",
+            "destino": "pendentes"
+          }
+        },
+        {
+          "timestamp": "2026-02-26T15:44:06.599Z",
+          "data": "26/02/2026",
+          "hora": "15:44",
+          "tipo": "desatribuicao",
+          "justificacao": "teste 3",
+          "contexto": {
+            "matricula_origem": "BG-52-ZE",
+            "destino": "pendentes"
+          }
+        }
+      ],
+      "Data Realizado": "13/02/2026",
+      "Quantidade a Entregar": "36",
+      "Observações": "MATERIAL JÁ SE ENCONTRA NO TOJAL"
+    },
+    "n/a|frezado (semana toda)||a16 ascendi|alenquer|ana rita": {
+      "Realizado?": "completo",
+      "Data Planeado": "23/12/2025",
+      "Planeado Matricula": null,
+      "Planeado Data": null,
+      "Justificacao Excesso Horas": null,
+      "Justificacao Desatribuicao": null,
+      "_HistoricoJustificacoes": null,
+      "Data Realizado": "23/12/2025",
+      "Quantidade a Entregar": "Semana Toda",
+      "Observações": "Retoma dia 5 de Janeiro"
+    },
+    "2400|frente marco de ventosa (1 un)\ntraseira marco de ventosa (1 un)\nfundo marco de ventosa (1 un)\ntampa marco de ventosa (1 un)|12/12/2025|nof|salvaterra de magos|688": {
+      "Realizado?": "completo",
+      "Data Planeado": "22/12/2025",
+      "Planeado Matricula": null,
+      "Planeado Data": null,
+      "Justificacao Excesso Horas": null,
+      "Justificacao Desatribuicao": null,
+      "_HistoricoJustificacoes": null,
+      "Data Realizado": "22/12/2025",
+      "Quantidade a Entregar": "1111",
+      "Observações": ""
+    },
+    "401|serviço em obra|16/12/2025|tojal|quinta do brejo|mario leal": {
+      "Realizado?": "completo",
+      "Data Planeado": "16/12/2025",
+      "Planeado Matricula": null,
+      "Planeado Data": null,
+      "Justificacao Excesso Horas": null,
+      "Justificacao Desatribuicao": null,
+      "_HistoricoJustificacoes": null,
+      "Data Realizado": "22/12/2025",
+      "Quantidade a Entregar": "1",
+      "Observações": ""
+    },
+    "2306|gerador 70kva (1 un)|18/12/2025|tojal|ruela (https://maps.app.goo.gl/o8jvjxfs7sbalvaj8)|email fabio lourenço": {
+      "Realizado?": "completo",
+      "Data Planeado": "05/01/2026",
+      "Planeado Matricula": null,
+      "Planeado Data": null,
+      "Justificacao Excesso Horas": null,
+      "Justificacao Desatribuicao": null,
+      "_HistoricoJustificacoes": null,
+      "Data Realizado": "05/01/2026",
+      "Quantidade a Entregar": "1",
+      "Observações": ""
+    },
+    "005|panos absorvente universal 50 * 40 cm|05/01/2026|armazém tojal|acj silva, corroios (https://maps.app.goo.gl/c9isums3gra6bpnb8)|696": {
+      "Realizado?": "completo",
+      "Data Planeado": "05/01/2026",
+      "Planeado Matricula": null,
+      "Planeado Data": null,
+      "Justificacao Excesso Horas": null,
+      "Justificacao Desatribuicao": null,
+      "_HistoricoJustificacoes": null,
+      "Data Realizado": "05/01/2026",
+      "Quantidade a Entregar": "ABS. 100L",
+      "Observações": ""
+    },
+    "quinta do brejo|painel vedação betão 3000x1300x90mm (58 un)\npilar betão vedação 3600x250x250mm (36 un)|01/03/2026|tojal|quinta do brejo|": {
+      "Realizado?": "pendente",
+      "Data Planeado": "",
+      "Planeado Matricula": null,
+      "Planeado Data": null,
+      "Justificacao Excesso Horas": null,
+      "Justificacao Desatribuicao": null,
+      "_HistoricoJustificacoes": null,
+      "Data Realizado": "",
+      "Quantidade a Entregar": "5836",
+      "Observações": ""
+    },
+    "2451|anel dn1250x1000 (16 un) (12 un)|15/01/2026|nof|óbidos|13": {
+      "Realizado?": "pendente",
+      "Data Planeado": "13/02/2026",
+      "Planeado Matricula": "",
+      "Planeado Data": "",
+      "Justificacao Excesso Horas": "03",
+      "Justificacao Desatribuicao": "teste1",
+      "_HistoricoJustificacoes": [
+        {
+          "timestamp": "2026-02-13T09:00:45.159Z",
+          "data": "13/02/2026",
+          "hora": "09:00",
+          "tipo": "excesso_horas",
+          "justificacao": "É  necessario",
+          "contexto": {
+            "matricula": "BG-52-ZE",
+            "data_planeado": "16/02/2026",
+            "horas_previstas": 14,
+            "limite_horas": 10
+          }
+        },
+        {
+          "timestamp": "2026-02-13T09:01:36.936Z",
+          "data": "13/02/2026",
+          "hora": "09:01",
+          "tipo": "desatribuicao",
+          "justificacao": "ANULADO",
+          "contexto": {
+            "matricula_origem": "BG-52-ZE",
+            "destino": "pendentes"
+          }
+        },
+        {
+          "timestamp": "2026-02-13T09:38:42.500Z",
+          "data": "13/02/2026",
+          "hora": "09:38",
+          "tipo": "desatribuicao",
+          "justificacao": "teste",
+          "contexto": {
+            "matricula_origem": "BG-52-ZE",
+            "destino": "pendentes"
+          }
+        },
+        {
+          "timestamp": "2026-02-13T11:03:35.174Z",
+          "data": "13/02/2026",
+          "hora": "11:03",
+          "tipo": "desatribuicao",
+          "justificacao": "teste1",
+          "contexto": {
+            "matricula_origem": "BG-52-ZE",
+            "destino": "pendentes"
+          }
+        },
+        {
+          "timestamp": "2026-02-13T11:09:00.256Z",
+          "data": "13/02/2026",
+          "hora": "11:09",
+          "tipo": "desatribuicao",
+          "justificacao": "teste1",
+          "contexto": {
+            "matricula_origem": "BG-52-ZE",
+            "destino": "pendentes"
+          }
+        },
+        {
+          "timestamp": "2026-02-13T11:54:18.798Z",
+          "data": "13/02/2026",
+          "hora": "11:54",
+          "tipo": "desatribuicao",
+          "justificacao": "teste1",
+          "contexto": {
+            "matricula_origem": "BG-52-ZE",
+            "destino": "pendentes"
+          }
+        },
+        {
+          "timestamp": "2026-02-13T14:07:35.816Z",
+          "data": "13/02/2026",
+          "hora": "14:07",
+          "tipo": "desatribuicao",
+          "justificacao": "teste1",
+          "contexto": {
+            "matricula_origem": "BG-52-ZE",
+            "destino": "pendentes"
+          }
+        },
+        {
+          "timestamp": "2026-02-13T14:08:11.623Z",
+          "data": "13/02/2026",
+          "hora": "14:08",
+          "tipo": "excesso_horas",
+          "justificacao": "É  necessario",
+          "contexto": {
+            "matricula": "BG-52-ZE",
+            "data_planeado": "16/02/2026",
+            "horas_previstas": 13,
+            "limite_horas": 10
+          }
+        },
+        {
+          "timestamp": "2026-02-13T14:08:25.775Z",
+          "data": "13/02/2026",
+          "hora": "14:08",
+          "tipo": "desatribuicao",
+          "justificacao": "teste1",
+          "contexto": {
+            "matricula_origem": "BG-52-ZE",
+            "destino": "pendentes"
+          }
+        },
+        {
+          "timestamp": "2026-02-18T10:48:01.699Z",
+          "data": "18/02/2026",
+          "hora": "10:48",
+          "tipo": "excesso_horas",
+          "justificacao": "É  necessario",
+          "contexto": {
+            "matricula": "BG-52-ZE",
+            "data_planeado": "19/02/2026",
+            "horas_previstas": 11,
+            "limite_horas": 10
+          }
+        },
+        {
+          "timestamp": "2026-02-18T10:48:14.156Z",
+          "data": "18/02/2026",
+          "hora": "10:48",
+          "tipo": "excesso_horas",
+          "justificacao": "03",
+          "contexto": {
+            "matricula": "BG-52-ZE",
+            "data_planeado": "19/02/2026",
+            "horas_previstas": 11,
+            "limite_horas": 10
+          }
+        },
+        {
+          "timestamp": "2026-02-18T11:23:59.207Z",
+          "data": "18/02/2026",
+          "hora": "11:23",
+          "tipo": "desatribuicao",
+          "justificacao": "teste1",
+          "contexto": {
+            "matricula_origem": "BG-52-ZE",
+            "destino": "pendentes"
+          }
+        },
+        {
+          "timestamp": "2026-02-18T12:24:22.507Z",
+          "data": "18/02/2026",
+          "hora": "12:24",
+          "tipo": "desatribuicao",
+          "justificacao": "teste1",
+          "contexto": {
+            "matricula_origem": "BG-52-ZE",
+            "destino": "pendentes"
+          }
+        }
+      ],
+      "Data Realizado": "",
+      "Quantidade a Entregar": "12",
+      "Observações": "A pedido do Engº Nelson Delgado - Reagendar para Quinta-feira 15/01/2026"
+    },
+    "2370|tijolo 30x20x11cm (1 un) (1 un)\ntijolo 30x20x15cm (1 un) (1 un)\ntijolo 30x20x20cm (1 un) (1 un)\ntijolo 30x20x07 (1 un) (1 un)\ntotal de paletes (122 un) (122 un)|15/01/2026|cerâmica f. santiago|óbidos westcliffs|17": {
+      "Realizado?": "pendente",
+      "Data Planeado": "",
+      "Planeado Matricula": "",
+      "Planeado Data": "",
+      "Justificacao Excesso Horas": "É necessario",
+      "Justificacao Desatribuicao": "teste1",
+      "_HistoricoJustificacoes": [
+        {
+          "timestamp": "2026-02-13T09:35:33.103Z",
+          "data": "13/02/2026",
+          "hora": "09:35",
+          "tipo": "excesso_horas",
+          "justificacao": "É necessario",
+          "contexto": {
+            "matricula": "BG-52-ZE",
+            "data_planeado": "16/02/2026",
+            "horas_previstas": 15,
+            "limite_horas": 10
+          }
+        },
+        {
+          "timestamp": "2026-02-13T09:36:10.832Z",
+          "data": "13/02/2026",
+          "hora": "09:36",
+          "tipo": "desatribuicao",
+          "justificacao": "teste",
+          "contexto": {
+            "matricula_origem": "BG-52-ZE",
+            "destino": "pendentes"
+          }
+        },
+        {
+          "timestamp": "2026-02-13T11:03:39.677Z",
+          "data": "13/02/2026",
+          "hora": "11:03",
+          "tipo": "desatribuicao",
+          "justificacao": "teste1",
+          "contexto": {
+            "matricula_origem": "BG-52-ZE",
+            "destino": "pendentes"
+          }
+        },
+        {
+          "timestamp": "2026-02-26T15:44:28.204Z",
+          "data": "26/02/2026",
+          "hora": "15:44",
+          "tipo": "desatribuicao",
+          "justificacao": "teste1",
+          "contexto": {
+            "matricula_origem": "BG-52-ZE",
+            "destino": "pendentes"
+          }
+        }
+      ],
+      "Data Realizado": "16/02/2026",
+      "Quantidade a Entregar": "8 352 Un8 400 Un2 016 Un4 320 Un122 Un",
+      "Observações": ""
+    },
+    "2408|manilha dn500x2000 armadura aco a500 classe iii (38 un)\njunta borracha para manilha dn500 - arpao (38 un)\nanel dn1250x300 (2 un)\nacrescento caixa nr2 - 1200x750x400-altura - s/ fu (16 un)\nmanilha dn400x2000 armadura aco a500 classe v (26 un)\njunta borracha para manilha dn400 - arpao (26 un)\nanel dn1000x500 (12 un)\ncaixa visita 300x300x350 sem fundo (10 un)\nmanilha dn600x2000 armadura aco a500 classe iii (41 un)\njunta borracha para manilha dn600 - arpao (41 un)\nanel betão normal dn1250x500 (14 un)|26/01/2026|nof|tojal|19": {
+      "Realizado?": "pendente",
+      "Data Planeado": "",
+      "Planeado Matricula": null,
+      "Planeado Data": null,
+      "Justificacao Excesso Horas": null,
+      "Justificacao Desatribuicao": null,
+      "_HistoricoJustificacoes": null,
+      "Data Realizado": "",
+      "Quantidade a Entregar": "38 Un38 Un2 Un16 Un26 Un26 Un12 Un10 Un41 Un41 Un14 Un",
+      "Observações": ""
+    },
+    "2451|tubo de 110x6000 junta autoblocante pn10 (180 metros) (180 metros)\ntubo de 75x6000 junta autoblocante pn10 (36 metros) (36 metros)\ntubo de 90x6000 junta autoblocante pn10 (36 metros) (36 metros)|15/01/2026|artecimel|óbidos westcliffs|20": {
+      "Realizado?": "pendente",
+      "Data Planeado": "",
+      "Planeado Matricula": "",
+      "Planeado Data": "",
+      "Justificacao Excesso Horas": "teste02",
+      "Justificacao Desatribuicao": "teste1",
+      "_HistoricoJustificacoes": [
+        {
+          "timestamp": "2026-02-18T10:47:23.684Z",
+          "data": "18/02/2026",
+          "hora": "10:47",
+          "tipo": "excesso_horas",
+          "justificacao": "E necessario",
+          "contexto": {
+            "matricula": "BG-52-ZE",
+            "data_planeado": "19/02/2026",
+            "horas_previstas": 11,
+            "limite_horas": 10
+          }
+        },
+        {
+          "timestamp": "2026-02-18T10:48:09.281Z",
+          "data": "18/02/2026",
+          "hora": "10:48",
+          "tipo": "excesso_horas",
+          "justificacao": "teste02",
+          "contexto": {
+            "matricula": "BG-52-ZE",
+            "data_planeado": "19/02/2026",
+            "horas_previstas": 11,
+            "limite_horas": 10
+          }
+        },
+        {
+          "timestamp": "2026-02-18T11:24:09.019Z",
+          "data": "18/02/2026",
+          "hora": "11:24",
+          "tipo": "desatribuicao",
+          "justificacao": "teste1",
+          "contexto": {
+            "matricula_origem": "BG-52-ZE",
+            "destino": "pendentes"
+          }
+        },
+        {
+          "timestamp": "2026-02-18T12:24:19.996Z",
+          "data": "18/02/2026",
+          "hora": "12:24",
+          "tipo": "desatribuicao",
+          "justificacao": "teste1",
+          "contexto": {
+            "matricula_origem": "BG-52-ZE",
+            "destino": "pendentes"
+          }
+        }
+      ],
+      "Data Realizado": "",
+      "Quantidade a Entregar": "180 Metros36 Metros36 Metros",
+      "Observações": ""
+    },
+    "2446|sinalização obra 1,300x2,500x0,300 (x un)\nacessorios de elevação  rd20 (4 un)\nm - direito 1,300x2,500x0,300 (3 un)|21/01/2026|tojal|en8 - gradil|36": {
+      "Realizado?": "pendente",
+      "Data Planeado": "",
+      "Planeado Matricula": null,
+      "Planeado Data": null,
+      "Justificacao Excesso Horas": null,
+      "Justificacao Desatribuicao": null,
+      "_HistoricoJustificacoes": null,
+      "Data Realizado": "",
+      "Quantidade a Entregar": "x Un4 Un3 Un",
+      "Observações": ""
+    },
+    "2452|tampa d400 p/ cx nr1 telecomunicações (2 tampas) (2 tampas)\ntubo corrugado de 315 sn8 duralight (402 m) (402 m)|20/01/2026|artecimel|armazém tojal|43": {
+      "Realizado?": "pendente",
+      "Data Planeado": "",
+      "Planeado Matricula": "",
+      "Planeado Data": "",
+      "Justificacao Excesso Horas": ".",
+      "Justificacao Desatribuicao": "c",
+      "_HistoricoJustificacoes": [
+        {
+          "timestamp": "2026-02-18T10:46:59.010Z",
+          "data": "18/02/2026",
+          "hora": "10:46",
+          "tipo": "excesso_horas",
+          "justificacao": ".",
+          "contexto": {
+            "matricula": "BG-52-ZE",
+            "data_planeado": "19/02/2026",
+            "horas_previstas": 11,
+            "limite_horas": 10
+          }
+        },
+        {
+          "timestamp": "2026-02-18T10:47:27.605Z",
+          "data": "18/02/2026",
+          "hora": "10:47",
+          "tipo": "excesso_horas",
+          "justificacao": ".",
+          "contexto": {
+            "matricula": "BG-52-ZE",
+            "data_planeado": "19/02/2026",
+            "horas_previstas": 11,
+            "limite_horas": 10
+          }
+        },
+        {
+          "timestamp": "2026-02-18T11:24:12.414Z",
+          "data": "18/02/2026",
+          "hora": "11:24",
+          "tipo": "desatribuicao",
+          "justificacao": "c",
+          "contexto": {
+            "matricula_origem": "BG-52-ZE",
+            "destino": "pendentes"
+          }
+        },
+        {
+          "timestamp": "2026-02-18T11:32:54.567Z",
+          "data": "18/02/2026",
+          "hora": "11:32",
+          "tipo": "excesso_horas",
+          "justificacao": ".",
+          "contexto": {
+            "matricula": "BG-52-ZE",
+            "data_planeado": "19/02/2026",
+            "horas_previstas": 11,
+            "limite_horas": 10
+          }
+        },
+        {
+          "timestamp": "2026-02-18T12:24:25.292Z",
+          "data": "18/02/2026",
+          "hora": "12:24",
+          "tipo": "desatribuicao",
+          "justificacao": "c",
+          "contexto": {
+            "matricula_origem": "BG-52-ZE",
+            "destino": "pendentes"
+          }
+        }
+      ],
+      "Data Realizado": "",
+      "Quantidade a Entregar": "8 Un402 M",
+      "Observações": ""
+    },
+    "2343|rede tremida inox 304 m20 arame 2.0 mm (30 m2)|20/01/2026|vedamisto|xévora 2343|42": {
+      "Realizado?": "pendente",
+      "Data Planeado": "",
+      "Planeado Matricula": "",
+      "Planeado Data": "",
+      "Justificacao Excesso Horas": null,
+      "Justificacao Desatribuicao": null,
+      "_HistoricoJustificacoes": null,
+      "Data Realizado": "",
+      "Quantidade a Entregar": "30",
+      "Observações": ""
+    },
+    "2403|anel betão normal dn1000x500 (12 un) (12 un)\nanel betão normal dn1000x300 (8 un) (8 un)\ncúpula excêntrica dn600x600x1000 (23 un) (23 un)\nanel betão normal dn1250x1000 (12 un) (12 un)\nanel betão normal dn1250x300 (4 un) (4 un)\nanel betão normal dn1250x500 (12 un) (12 un)\ncúpula excêntrica dn600x1000x1250 (12 un) (12 un)\nbloco betão curvo 15x20x40 (140 un) (140 un)\nanel betão normal dn1000x1000 (23 un) (23 un)|21/01/2026|nof|óbidos, surf park|45": {
+      "Realizado?": "pendente",
+      "Data Planeado": "",
+      "Planeado Matricula": null,
+      "Planeado Data": null,
+      "Justificacao Excesso Horas": null,
+      "Justificacao Desatribuicao": null,
+      "_HistoricoJustificacoes": null,
+      "Data Realizado": "",
+      "Quantidade a Entregar": "12 Un8 Un23 Un12 Un4 Un12 Un12 Un140 Un23 Un",
+      "Observações": ""
+    },
+    "018|tubo corrugado de 315 sn8 duralight (50 m)\ntubo corrugado de 400 sn8 duralight (30 m)\ntubo corrugado de 200 sn8 duralight (60 m)|22/01/2026|artecimel|tojal|47": {
+      "Realizado?": "pendente",
+      "Data Planeado": "",
+      "Planeado Matricula": null,
+      "Planeado Data": null,
+      "Justificacao Excesso Horas": null,
+      "Justificacao Desatribuicao": null,
+      "_HistoricoJustificacoes": null,
+      "Data Realizado": "",
+      "Quantidade a Entregar": "50 M30 M60 M",
+      "Observações": ""
+    },
+    "2404|anel betão normal dn1250x300 (4 un)||nof|évora|48": {
+      "Realizado?": "pendente",
+      "Data Planeado": "",
+      "Planeado Matricula": "",
+      "Planeado Data": "",
+      "Justificacao Excesso Horas": null,
+      "Justificacao Desatribuicao": null,
+      "_HistoricoJustificacoes": null,
+      "Data Realizado": "",
+      "Quantidade a Entregar": "4 Un",
+      "Observações": ""
+    },
+    "2396|tubo dreno dn200 sn2 c/filtro - rolo 50mts (750 m)\nboca aterro s/ base manilha 800 (2 un)\ncúpula excêntrica dn600x600x1000 (1 un)|26/01/2026|tojal e nof|campo maior|49": {
+      "Realizado?": "pendente",
+      "Data Planeado": "",
+      "Planeado Matricula": null,
+      "Planeado Data": null,
+      "Justificacao Excesso Horas": null,
+      "Justificacao Desatribuicao": null,
+      "_HistoricoJustificacoes": null,
+      "Data Realizado": "",
+      "Quantidade a Entregar": "750 M\n2 Un\n1 Un",
+      "Observações": ""
+    },
+    "2397|materiais diversos ro50+box's 1 e 4 (1 un)|26/01/2026|tojal e sobrissul|ponte de alcorrêgo|50": {
+      "Realizado?": "pendente",
+      "Data Planeado": "",
+      "Planeado Matricula": null,
+      "Planeado Data": null,
+      "Justificacao Excesso Horas": null,
+      "Justificacao Desatribuicao": null,
+      "_HistoricoJustificacoes": null,
+      "Data Realizado": "",
+      "Quantidade a Entregar": "1 Un",
+      "Observações": ""
+    },
+    "2408|materiais diversos (1 un)\ncontentor ferramenteiro n º45 (1 un)\ncontentor wc nº 108 (1 un)\ncontentor escritorio nº67 (1 un)|02/02/2026|tojal|escola porto de mós|51": {
+      "Realizado?": "pendente",
+      "Data Planeado": "",
+      "Planeado Matricula": null,
+      "Planeado Data": null,
+      "Justificacao Excesso Horas": null,
+      "Justificacao Desatribuicao": null,
+      "_HistoricoJustificacoes": null,
+      "Data Realizado": "",
+      "Quantidade a Entregar": "1 Un1 Un1 Un1 Un",
+      "Observações": "A pedido do Engº João Freire, adiamento da carga para dia 02/02"
+    },
+    "2435|manilha betão simples dn400x1000 (43 un)|26/01/2026|nof|tojal|57": {
+      "Realizado?": "pendente",
+      "Data Planeado": "",
+      "Planeado Matricula": null,
+      "Planeado Data": null,
+      "Justificacao Excesso Horas": null,
+      "Justificacao Desatribuicao": null,
+      "_HistoricoJustificacoes": null,
+      "Data Realizado": "",
+      "Quantidade a Entregar": "43 Un",
+      "Observações": ""
+    },
+    "019|maciços (3 cargas)|01/02/2026|alenquer|tojal|mário leal": {
+      "Realizado?": "pendente",
+      "Data Planeado": "",
+      "Planeado Matricula": null,
+      "Planeado Data": null,
+      "Justificacao Excesso Horas": null,
+      "Justificacao Desatribuicao": null,
+      "_HistoricoJustificacoes": null,
+      "Data Realizado": "",
+      "Quantidade a Entregar": "3 Cargas",
+      "Observações": ""
+    },
+    "018|tijolo 30x20x20cm (576 un)\ntijolo 30x20x15cm (672 un)\npaletes (11 un)|02/02/2026|cerâmica f. santiago|tojal|64": {
+      "Realizado?": "pendente",
+      "Data Planeado": "",
+      "Planeado Matricula": null,
+      "Planeado Data": null,
+      "Justificacao Excesso Horas": null,
+      "Justificacao Desatribuicao": null,
+      "_HistoricoJustificacoes": null,
+      "Data Realizado": "",
+      "Quantidade a Entregar": "576 Un\n672 Un\n11 Un",
+      "Observações": ""
+    },
+    "2371|tijolo 30x20x11cm (696 un)\npaletes (3 un)|10/02/2026|cerâmica f. santiago|almada|64": {
+      "Realizado?": "pendente",
+      "Data Planeado": "",
+      "Planeado Matricula": null,
+      "Planeado Data": null,
+      "Justificacao Excesso Horas": null,
+      "Justificacao Desatribuicao": null,
+      "_HistoricoJustificacoes": null,
+      "Data Realizado": "",
+      "Quantidade a Entregar": "696 Un3 Un ",
+      "Observações": "Fornecedor não tem tijolo de 11"
+    },
+    "2215|tubo corrugado 125 classe n vara vermelho (42 m)|03/02/2026|artecimel|marinha grande escola lis|67": {
+      "Realizado?": "pendente",
+      "Data Planeado": "",
+      "Planeado Matricula": null,
+      "Planeado Data": null,
+      "Justificacao Excesso Horas": null,
+      "Justificacao Desatribuicao": null,
+      "_HistoricoJustificacoes": null,
+      "Data Realizado": "",
+      "Quantidade a Entregar": "42 M",
+      "Observações": ""
+    },
+    "2451|tampa dn1700x180mm-esp 2m.f.10 com furo 600 (2 un)\ntampa dn1450x180mm esp 2m.f.10 furo dn600 (4 un)|06/02/2026|nof|óbidos|73": {
+      "Realizado?": "pendente",
+      "Data Planeado": "",
+      "Planeado Matricula": null,
+      "Planeado Data": null,
+      "Justificacao Excesso Horas": null,
+      "Justificacao Desatribuicao": null,
+      "_HistoricoJustificacoes": null,
+      "Data Realizado": "",
+      "Quantidade a Entregar": "2 Un\n4 Un",
+      "Observações": ""
+    }
+  }
+}

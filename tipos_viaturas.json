@@ -1,0 +1,44 @@
+{
+  "tipos": [
+    {
+      "id": "carro-grua",
+      "nome": "Carro Grua",
+      "icone": "fa-truck-pickup"
+    },
+    {
+      "id": "semi-reboque",
+      "nome": "Semi-Reboque Caixote",
+      "icone": "fa-trailer"
+    },
+    {
+      "id": "porta-maquinas",
+      "nome": "Porta-Máquinas",
+      "icone": "fa-truck-monster"
+    },
+    {
+      "id": "estrado",
+      "nome": "Estrado",
+      "icone": "fa-truck-flatbed"
+    },
+    {
+      "id": "carro-agua",
+      "nome": "Carro de Água",
+      "icone": "fa-tint"
+    },
+    {
+      "id": "carro-cola",
+      "nome": "Carro Cola",
+      "icone": "fa-fill-drip"
+    },
+    {
+      "id": "quatro-eixos",
+      "nome": "4º Eixos",
+      "icone": "fa-truck-moving"
+    },
+    {
+      "id": "tres-eixos",
+      "nome": "3º Eixos",
+      "icone": "fa-truck"
+    }
+  ]
+}
